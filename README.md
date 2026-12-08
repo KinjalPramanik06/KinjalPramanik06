@@ -98,12 +98,12 @@ I'm building strong fundamentals in programming and problem solving, while explo
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 2
-2. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Nov 28
-3. ⬆️ Pushed changes to [KinjalPramanik06/KinjalPramanik06](https://github.com/KinjalPramanik06/KinjalPramanik06) · Nov 27
-4. ⬆️ Pushed changes to [KinjalPramanik06/StudentOS](https://github.com/KinjalPramanik06/StudentOS) · Nov 25
-5. ⬆️ Pushed changes to [KinjalPramanik06/HealthGuard_Prototype](https://github.com/KinjalPramanik06/HealthGuard_Prototype) · Nov 25
-6. ⬆️ Pushed changes to [KinjalPramanik06/StudentOS](https://github.com/KinjalPramanik06/StudentOS) · Nov 20
+1. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 7
+2. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 2
+3. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Nov 28
+4. ⬆️ Pushed changes to [KinjalPramanik06/KinjalPramanik06](https://github.com/KinjalPramanik06/KinjalPramanik06) · Nov 27
+5. ⬆️ Pushed changes to [KinjalPramanik06/StudentOS](https://github.com/KinjalPramanik06/StudentOS) · Nov 25
+6. ⬆️ Pushed changes to [KinjalPramanik06/HealthGuard_Prototype](https://github.com/KinjalPramanik06/HealthGuard_Prototype) · Nov 25
 <!--END_SECTION:activity-->
 
 
