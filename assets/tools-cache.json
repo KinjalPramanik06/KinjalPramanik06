@@ -1,18 +1,25 @@
 {
   "version": 2,
   "repos": {
+    "KinjalPramanik06/Ascii": {
+      "pushedAt": "2026-12-24T20:16:09Z",
+      "tools": [
+        "vercel",
+        "html"
+      ]
+    },
+    "KinjalPramanik06/DSA-C-Program": {
+      "pushedAt": "2026-12-24T18:52:11Z",
+      "tools": [
+        "c"
+      ]
+    },
     "KinjalPramanik06/KinjalPramanik06": {
-      "pushedAt": "2026-12-24T06:59:06Z",
+      "pushedAt": "2026-12-24T14:44:26Z",
       "tools": [
         "vercel",
         "html",
         "githubactions"
-      ]
-    },
-    "KinjalPramanik06/DSA-C-Program": {
-      "pushedAt": "2026-12-19T13:29:35Z",
-      "tools": [
-        "c"
       ]
     },
     "KinjalPramanik06/StudentOS": {
