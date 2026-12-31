@@ -98,12 +98,12 @@ I'm building strong fundamentals in programming and problem solving, while explo
 ## ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 29
-2. ⬆️ Pushed changes to [KinjalPramanik06/Ascii](https://github.com/KinjalPramanik06/Ascii) · Dec 25
-3. ⬆️ Pushed changes to [KinjalPramanik06/Ascii](https://github.com/KinjalPramanik06/Ascii) · Dec 24
-4. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 24
-5. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 19
-6. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 17
+1. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 30
+2. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 29
+3. ⬆️ Pushed changes to [KinjalPramanik06/Ascii](https://github.com/KinjalPramanik06/Ascii) · Dec 25
+4. ⬆️ Pushed changes to [KinjalPramanik06/Ascii](https://github.com/KinjalPramanik06/Ascii) · Dec 24
+5. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 24
+6. ⬆️ Pushed changes to [KinjalPramanik06/DSA-C-Program](https://github.com/KinjalPramanik06/DSA-C-Program) · Dec 19
 <!--END_SECTION:activity-->
 
 
