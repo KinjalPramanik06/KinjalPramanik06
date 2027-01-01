@@ -5,13 +5,13 @@
 <line x1="330" y1="28" x2="330" y2="167" stroke="#30363D" stroke-width="1"/>
 <text class="num" x="82.5" y="86">200</text>
 <text class="lbl" x="82.5" y="114">Total Contributions</text>
-<text class="dt" x="82.5" y="138">Mar 9 - Present</text>
+<text class="dt" x="82.5" y="138">Mar 9, 2026 - Present</text>
 <circle cx="247.5" cy="75" r="40" fill="none" stroke="#06B6D4" stroke-width="5"/>
 <text class="num" x="247.5" y="86">3</text>
 <g transform="translate(247.5,35)"><circle r="12" fill="#0D1117"/><path d="M0 -9 C3 -5 7 -3 7 2 C7 6 4 9 0 9 C-4 9 -7 6 -7 2 C-7 -1 -5 -3 -4 -6 C-2 -4 -1 -4 0 -9 Z" fill="#A78BFA"/></g>
 <text class="cur" x="247.5" y="140">Current Streak</text>
-<text class="dt" x="247.5" y="160">Dec 29 - Dec 31</text>
+<text class="dt" x="247.5" y="160">Dec 29, 2026 - Dec 31, 2026</text>
 <text class="num" x="412.5" y="86">20</text>
 <text class="lbl" x="412.5" y="114">Longest Streak</text>
-<text class="dt" x="412.5" y="138">Oct 10 - Oct 29</text>
+<text class="dt" x="412.5" y="138">Oct 10, 2026 - Oct 29, 2026</text>
 </svg>
